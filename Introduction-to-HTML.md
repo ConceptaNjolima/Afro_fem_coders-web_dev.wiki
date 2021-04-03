@@ -1,4 +1,3 @@
-## INTRODUCTION TO HTML
 
 HTML (HyperText Markup Language) refers to all the text on websites. The text is written inside HTML tags that tell the browser how to order the content on the page. 
 

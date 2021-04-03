@@ -31,4 +31,4 @@ Read about the paragraph, heading, and link tags on the [W3Schools](https://www.
 ### Conclusion
 From our knowledge of HTMl tags, this week we will develop our first design challenge.
 
-![a gif with a woman saying let's go](https://media.giphy.com/media/Z9EvIRmLEOS3JNFeVb/giphy.gif)
+![a gif with a woman saying let's go](https://media.giphy.com/media/XDSBGwnjvTpoZGJhxY/giphy.gif)

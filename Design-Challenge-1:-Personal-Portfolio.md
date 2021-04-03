@@ -33,6 +33,7 @@ I hope they help you with the Design Challenge.
 5. Video tag
 > https://www.youtube.com/watch?v=x4r7af2Lcmw
 
-Completed the design challenge?
+
+#### Completed the design challenge?
 
 ![clapping hands](https://media.giphy.com/media/TlK63ETpu0aX6eJBRu0/giphy.gif)

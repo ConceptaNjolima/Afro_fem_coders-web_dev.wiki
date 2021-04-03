@@ -3,7 +3,7 @@
 HTML (HyperText Markup Language) refers to all the text on websites. The text is written inside HTML tags that tell the browser how to order the content on the page. 
 
 Using an example of the three major parts of a person; head, body, feet, every website’s Html will have a head containing a title, a body that will contain all the information of the website and a footer that will have some information like contact information.
-Consider [Queen Elizabeth National Park’s](website(https://www.queenelizabethnationalpark.com)
+Consider [Queen Elizabeth National Park’s website](https://www.queenelizabethnationalpark.com)
 
 > Are you able to identify the header, body, and footer of the website?
 
@@ -21,7 +21,7 @@ Read about the paragraph, heading, and link tags on the [W3Schools](https://www.
 
 1. W3Schools offers options of seeing how the HTMl code work with the “Try it Yourself” button. Definitely utilize that and feel free to edit the code to see the changes. 
 
-1. Also checkout List tags [here] ( https://www.w3schools.com/html/html_lists.asp)
+1. Also checkout List tags [here]( https://www.w3schools.com/html/html_lists.asp)
 > Note that lists will be divided into ordered, unordered, and other lists like description lists. 
 > What's the difference between these categories of lists? 
 

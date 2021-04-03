@@ -1,5 +1,5 @@
-1. [Home](https://github.com/ConceptaNjolima/Afro-Fem-coders/wiki/home)
-1. [Installation guide](https://github.com/ConceptaNjolima/Afro-Fem-coders/wiki/Installation-Guide)
+1. [Home](https://github.com/ConceptaNjolima/Afro_fem_coders/wiki)
+1. [Installation guide]()
 1. Introduction to HTML
 > * What is HTML and its relevance
 > * HTML structure (header, title, body)

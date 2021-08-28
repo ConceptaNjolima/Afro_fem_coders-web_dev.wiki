@@ -21,6 +21,20 @@ How did that go?
 ## Voila! That’s it!
 You are set up for success.
 
+### BONUS!!
+#### Plugins to install
+There are a couple of plugins to install that will better our experience. These plugins will ease our coding experience.
+
+Check out [this YouTube video](https://www.youtube.com/watch?v=PmdbndOoKq4) that walks through how to install extensions or plugins in Visual Studio Code.
+
+**Suggested Plugins:**
+* Liveserver: For immediate updating of html pages when saved
+* Auto rename tags
+* Prettier- Code formatter: For formatting of the code
+
+_Remember to check Format on Save in the Settings_
+
+
 ![a gif showing mission complete](https://media.giphy.com/media/H4zC1A2FZ0ViA6GcxD/giphy.gif) 
 
 

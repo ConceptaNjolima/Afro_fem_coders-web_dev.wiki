@@ -144,7 +144,7 @@ We all love bonuses. Why not a bonus html tag? 😄
 Comments are a way programmers add notes to their code. The comments are written in a way that the computer will not execute any thing in that format. However, these comments are very important when another person is reading your code, or you are reading your own code after a long time.
 
 So, in html, you can add comments using the `<!--The comment text is here -->`. So `<!--` is the opening tag and `-->` is the closing tag.
-Actually VS Code_(VS Code? What's that? That's a short form of Visual Studio code..Ahaaa, Learned it?)_ provides a shortcut. If you highlight text that you want to comment out and press `Ctrl+/`, the opening and closing tags are added for you! _Magic!!_
+Actually VS Code _(VS Code? What's that? That's a short form of Visual Studio code..Ahaaa, Learned it?)_ provides a shortcut. If you highlight text that you want to comment out and press `Ctrl+/`, the opening and closing tags are added for you! _Magic!!_
 
 What a Bonus!! 🎉 
 

@@ -149,6 +149,7 @@ Actually VS Code _(VS Code? What's that? That's a short form of Visual Studio co
 What a Bonus!! 🎉 
 
 ## More Resources
+**Install Live HTML Preview plugin in Visual Studio Code to view your HTML changes in real-time. This is the plugin I installed during the lecture session.**
 1. [Tables](https://www.youtube.com/watch?v=Zt-mC2Vfeek&ab_channel=PixemWeb)
 2. [Forms](https://www.youtube.com/watch?v=D4jj3HHrnSU)
 

@@ -21,17 +21,17 @@ Beyond storing your project remotely, do you see other advantages of using Githu
 
 ### Key terms used in Github
 
-Repository: Folder on Github where we will store the project contents from our project
-Add: Allows us to get the file on our phone ready so that they are added to GitHub
-Commit: Same as saving our changes on our local computer(phone)
-Push: Allows us save the changes in the Github repository for that project
+* Repository: Folder on Github where we will store the project contents from our project
+* Add: Allows us to get the file on our phone ready so that they are added to GitHub
+* Commit: Same as saving our changes on our local computer(phone)
+* Push: Allows us save the changes in the Github repository for that project
 
 Check out [this video](https://youtu.be/w3jLJU7DT5E) that has a fun explanation of GitHub.
 
 ## To get started
 Register for a GitHub account by clicking [HERE](https://github.com/)
 Post a screenshot of the first screen you see after signing up in our WhatsApp group.
-Great!! Net, we need to create a folder( Called repository) on Github for the project we will be creating in our Spck editor. This process is called creating a new repository. 
+Great!! Next, we need to create a folder( Called repository) on Github for the project we will be creating in our Spck editor. This process is called creating a new repository. 
 
 Watch this [video](https://www.youtube.com/watch?v=XzqQWxvsZDI) about creating a repository in Spck editor
 

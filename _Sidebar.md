@@ -4,7 +4,7 @@
 > * [Design Challenge 1: Personal Portfolio](https://github.com/ConceptaNjolima/Afro_fem_coders/wiki/Design-Challenge-1:-Personal-Portfolio)
 4. [More HTML Tags](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/More-HTML-tags)
 > * [Design Challenge 2: Bakery website](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-2:-Bakery-website)
-5. Introduction to Github
+5. [Introduction to Github](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-Github)
 6. Introduction to CSS(Cascading Styling Sheets)
 7. Advanced HTML
 8. Javascript

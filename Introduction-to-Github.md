@@ -5,7 +5,7 @@ Congratulations!!! You survived the HTML tags 😊
 
 In the last two weeks, you developed websites using different html tags.
 
-All the code you wrote in these projects is on your phone and if you lost access to your phone, then an entire website would be lost.
+All the code you wrote in these projects is on your phone and if you lost access to your laptop, then an entire website would be lost.
 Imagine what a setback that would be to an organization that you develop a website for.
 
 Well, a good question is what if I save all my files on google drive or on a flash drive?
@@ -30,13 +30,13 @@ Check out [this video](https://youtu.be/w3jLJU7DT5E) that has a fun explanation 
 
 ## To get started
 Register for a GitHub account by clicking [HERE](https://github.com/)
-Post a screenshot of the first screen you see after signing up in our WhatsApp group.
-Great!! Next, we need to create a folder( Called repository) on Github for the project we will be creating in our Spck editor. This process is called creating a new repository. 
 
-Watch this [video](https://www.youtube.com/watch?v=XzqQWxvsZDI) about creating a repository in Spck editor
 
-Next, we will need to connect the GitHub account we just created to VS Code. This will enable easy pushing of our committed changes to Github.
-Watch [this video](https://www.youtube.com/watch?v=3Tn58KQvWtU) that shows the entire process of connecting GitHub to spck editor!
+Great!! Next, we need to create a folder( Called repository) on Github for the project we will be creating in our VS Code. This process is called creating a new repository. 
+
+Watch this [video](https://www.youtube.com/watch?v=3Tn58KQvWtU) about creating a repository in VS Code
+
+Next, we will need to connect the GitHub account we just created to the spck editor. This will enable easy pushing of our committed changes to Github.
 
 Well done!! 👏 
 You just made your first commit on GitHub, a website and service that we hear geeks rave about all the time, yet a lot of people don’t really understand what it does. :)

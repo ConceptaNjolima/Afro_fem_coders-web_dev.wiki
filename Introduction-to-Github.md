@@ -36,7 +36,7 @@ Great!! Next, we need to create a folder( Called repository) on Github for the p
 
 Watch this [video](https://www.youtube.com/watch?v=3Tn58KQvWtU) about creating a repository in VS Code
 
-Next, we will need to connect the GitHub account we just created to the spck editor. This will enable easy pushing of our committed changes to Github.
+Next, we will need to connect the GitHub account we just created to the VS Code. This will enable easy pushing of our committed changes to Github.
 
 Well done!! 👏 
 You just made your first commit on GitHub, a website and service that we hear geeks rave about all the time, yet a lot of people don’t really understand what it does. :)

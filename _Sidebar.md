@@ -5,9 +5,9 @@
 4. [More HTML Tags](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/More-HTML-tags)
 > * [Design Challenge 2: Bakery website](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-2:-Bakery-website)
 5. [Introduction to Github](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-Github)
-6. Introduction to CSS(Cascading Styling Sheets)
+6. [Introduction to CSS(Cascading Styling Sheets)](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-Cascading-Style-Sheets(CSS))
 7. Advanced HTML
-8. Javascript
+8. JavaScript
 9. Advanced Github
 10. Advanced CSS: Responsive Design and CSS Frameworks
 

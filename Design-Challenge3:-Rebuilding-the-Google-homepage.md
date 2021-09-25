@@ -2,7 +2,7 @@ In this week’s design challenge, we will be redesigning the Google homepage to
 
 To get started:
 1. Create a new repository on GitHub 
-2. Clone that repository in your spck editor
+2. Clone that repository in your VS Code
 3. Create an index.html file
 
 You will use your knowledge of Html and CSS to build your version of the google search page shown [here](https://www.google.com)

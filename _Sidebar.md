@@ -6,7 +6,7 @@
 > * [Design Challenge 2: Bakery website](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-2:-Bakery-website)
 5. [Introduction to Github](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-Github)
 6. [Introduction to CSS(Cascading Styling Sheets)](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-Cascading-Style-Sheets(CSS))
-> * [Design Challenge 2: Redesigning Google's homepage]()
+> * [Design Challenge 3: Redesigning Google's homepage](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge3:-Rebuilding-the-Google-homepage)
 7. Advanced HTML
 8. JavaScript
 9. Advanced Github

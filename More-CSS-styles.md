@@ -1,3 +1,7 @@
+Another week of CSS, Yeyyyy 👯 
+
+![CSS style gif of a man trying to open a blind in so many ways, just like finding the right dimension in CSS](https://media0.giphy.com/media/13FrpeVH09Zrb2/200.webp?cid=ecf05e47idvemvjypohdk2nmf6z05a36x76lx5apt4vn1d21&rid=200.webp&ct=g)
+
 Last week we added a style attribute to our HTML tags to add styles to our websites. But imagine how messy that quickly gets especially when you add so many styles!
 
 This week, we will be separating our code for styling from our HTML code by using a separate file that we will call styles.css

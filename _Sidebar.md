@@ -8,7 +8,7 @@
 6. [Introduction to CSS(Cascading Styling Sheets)](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-Cascading-Style-Sheets(CSS))
 > * [Design Challenge 3: Redesigning Google's homepage](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge3:-Rebuilding-the-Google-homepage)
 7. [Advanced HTML]()
-> *[Design Challenge 4: Rental management website](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-4)
+> * [Design Challenge 4: Rental management website](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-4)
 8. JavaScript
 9. Advanced Github
 10. Advanced CSS: Responsive Design and CSS Frameworks

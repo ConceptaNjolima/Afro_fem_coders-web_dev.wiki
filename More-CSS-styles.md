@@ -105,4 +105,6 @@ This can also be summarized as:
 ```css
 table {border:2px solid black;}
 ```
-### Resources
+
+### Time for you to practice more CSS styles!!
+![A woman saying Let's do it](https://media0.giphy.com/media/p6qWfRJ4RxltUEmrl9/200w.webp?cid=ecf05e47eekng2m5dhjbk7zxvwuqc7dms4n2odhgjvsn3htx&rid=200w.webp&ct=g)

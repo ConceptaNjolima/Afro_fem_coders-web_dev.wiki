@@ -92,13 +92,13 @@ To add borders to our tables, we will use a CSS style called borders.
 The border-style allows values for the border width, values, and border style.
 For example:
 
-‘’’ css
+``` css
 table {
   border-width: 2px;
   border-style: solid;
   border-color: black;
 }
-‘’’
+```
 
 This can also be summarized as:
 

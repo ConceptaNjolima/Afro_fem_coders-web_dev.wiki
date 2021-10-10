@@ -9,7 +9,8 @@
 > * [Design Challenge 3: Redesigning Google's homepage](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge3:-Rebuilding-the-Google-homepage)
 7. [More CSS](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/More-CSS-styles)
 > * [Design Challenge 4: Rental management website](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-4)
-8. JavaScript
+8. [Introduction to JavaScript](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-JavaScript)
+> * [Design Challenge 5: ]()
 9. Advanced Github
 10. Advanced CSS: Responsive Design and CSS Frameworks
 

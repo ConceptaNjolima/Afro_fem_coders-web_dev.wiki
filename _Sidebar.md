@@ -11,7 +11,7 @@
 > * [Design Challenge 4: Rental management website](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-4)
 8. [Introduction to JavaScript](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-JavaScript)
 > * [Design Challenge 5: Personal Portfolio 2](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-challenge-5:-Personal-portfolio-2)
-9. More JavaScript
+9. [JavaScript: Loops and variables](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Javascript:-Variables-and-loops-in-Javascript)
 > *[Design Challenge 6: Javascript Practice](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-6)
 10. Advanced CSS: Responsive Design and CSS Frameworks
 

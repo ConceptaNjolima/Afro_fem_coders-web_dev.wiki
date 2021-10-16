@@ -70,3 +70,6 @@ Another way to achieve loops is a do..while loop. You can find a detailed explan
 1. [while loop explained](https://www.w3schools.com/js/js_loop_while.asp)
 1. [Breaking out of loops](https://www.youtube.com/watch?v=QSuTH0C_3_Y)
 
+## Session review
+Please give feedback on how the track is going using [this link](https://docs.google.com/forms/d/1BC2ul7zlJgi759F-rhni7eNwDyhDkj6j888WdEYC0UQ/edit)
+

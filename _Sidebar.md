@@ -12,6 +12,11 @@
 8. [Introduction to JavaScript](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Introduction-to-JavaScript)
 > * [Design Challenge 5: Personal Portfolio 2](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-challenge-5:-Personal-portfolio-2)
 9. [JavaScript: Loops and variables](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Javascript:-Variables-and-loops-in-Javascript)
-> *[Design Challenge 6: Javascript Practice](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-6)
-10. Advanced CSS: Responsive Design and CSS Frameworks
+> * [Design Challenge 6: Javascript Practice](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-6)
+10. Javascript: Conditionals and functions
+> * Design Challenge 7: Building your calculator application
+11. Javascript: Working with the Document Object Model
+> * Final project planning
+12. Advanced CSS: Responsive Design and CSS Frameworks
+> * Final project
 

@@ -37,7 +37,7 @@ Summary Html document layout with CSS and js files
 
 When writing code, we sometimes want to specify the conditions under which certain code is executed. In Javascript, these conditions are specified using if, else if, and else statements.
 
-For example: According to the Ugandan law, all persons above the age of 18 years are not allowed to buy alcohol. Then we can write Javascript code to allow or deny someone from buying alcohol.
+For example: According to Ugandan law, all persons below the age of 18 years are not allowed to buy alcohol. Then we can write Javascript code to allow or deny someone from buying alcohol.
 
 ```js
 if (age>=18){

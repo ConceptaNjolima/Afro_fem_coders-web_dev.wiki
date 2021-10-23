@@ -14,7 +14,7 @@
 9. [JavaScript: Loops and variables](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Javascript:-Variables-and-loops-in-Javascript)
 > * [Design Challenge 6: Javascript Practice](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-6)
 10. Javascript: Conditionals and functions
-> * Design Challenge 7: Building your calculator application
+> * [Design Challenge 7: Building your calculator application](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge7:-Calculator-project)
 11. Javascript: Working with the Document Object Model
 > * Final project planning
 12. Advanced CSS: Responsive Design and CSS Frameworks

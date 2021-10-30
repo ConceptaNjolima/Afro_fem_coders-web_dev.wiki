@@ -17,5 +17,5 @@ Next, let's sketch out these pages.
 With a paper and pen/pencil, draw each page with the components of the page position as you would expect.
 Some examples of plans are:
 
-<img height= 300px width=200px src="https://github.com/The-NightWalkers/NightWalker/blob/master/Wireframe.jpg">
+<img height= 500px width=400px src="https://github.com/The-NightWalkers/NightWalker/blob/master/Wireframe.jpg">
 <img src="https://images.wondershare.com/mockitt/tips/paper-prototype.jpg">

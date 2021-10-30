@@ -5,7 +5,7 @@ I am super proud of everyone's progress this far! I hope we learned and will con
 This track is just a pinch of the cool stuff and awesome stuff in Web development.
 
 This week, we will plan out our projects. 
-> Note: **No HTML, CSS, or JS code during this week's design challenge**
+> Note: **No HTML, CSS, or JS code for this part of the design challenge**
 
 Let's get started. Get a paper and a pen or pencil
 1. List at least three businesses or community organizations that would benefit from a website?

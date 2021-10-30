@@ -7,6 +7,7 @@ This track is just a pinch of the cool stuff and awesome stuff in Web developmen
 This week, we will plan out our projects. 
 > Note: **No HTML, CSS, or JS code for this part of the design challenge**
 
+## Part 1: Ideation
 Let's get started. Get a paper and a pen or pencil
 1. List at least three businesses or community organizations that would benefit from a website?
 2. For each of the three businesses or organizations, what services would the website offer its customers?
@@ -14,6 +15,7 @@ Let's get started. Get a paper and a pen or pencil
 
 ***
 
+## Part 2: Prototype
 Next, let's sketch out these pages. 
 
 With a paper and pen/pencil, draw each page with the components of the page position as you would expect.
@@ -23,6 +25,8 @@ Examples of paper plans are:
 <img src="https://images.wondershare.com/mockitt/tips/paper-prototype.jpg">
 
 ***
+
+## Part 3: Welcome page
 
 Lastly, we will write HTML for the first page in our plan.
 1. Create a Github repository for your final project

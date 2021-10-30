@@ -16,7 +16,7 @@
 10. [Javascript: Conditionals and functions](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Javascript-conditionals-and-functions)
 > * [Design Challenge 7: Building your calculator application](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge7:-Calculator-project)
 11. Javascript: Working with the Document Object Model
-> * Final project planning
+> * [Final project planning](https://github.com/ConceptaNjolima/Afro_fem_coders-web_dev/wiki/Design-Challenge-8:-Project-planning)
 12. Advanced CSS: Responsive Design and CSS Frameworks
 > * Final project
 

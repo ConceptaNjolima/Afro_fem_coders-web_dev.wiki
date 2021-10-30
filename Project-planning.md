@@ -15,7 +15,14 @@ Let's get started. Get a paper and a pen or pencil
 Next, let's sketch out these pages. 
 
 With a paper and pen/pencil, draw each page with the components of the page position as you would expect.
-Some examples of plans are:
+Examples of paper plans are:
 
 <img height= 500px width=400px src="https://github.com/The-NightWalkers/NightWalker/blob/master/Wireframe.jpg">
 <img src="https://images.wondershare.com/mockitt/tips/paper-prototype.jpg">
+
+Lastly, we will write HTML for the first page in our plan.
+1. Create a Github repository for your final project
+2. Clone the repository in Visual Studio Code and create an index.html file that will act as your homepage.
+3. For this week, add HTML code to the index.html page to reproduce the home page you have in your plan.
+
+Remember to commit and push your changes frequently. 
